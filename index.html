@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -180,6 +179,130 @@
                 <span class="project-number">01</span>
             </div>
         </article>
+
+        <!-- UNIVERSITY ARCHIVE -->
+        <div class="archive-block reveal" id="university-works">
+            <div class="archive-topbar">
+                <div>
+                    <span class="project-category">UNIVERSITY ARCHIVE</span>
+                    <h3>BANGKOK UNIVERSITY WORKS</h3>
+                </div>
+
+                <div class="filter-bar" role="tablist" aria-label="Filter university works">
+                    <button class="filter-btn active" data-filter="all" type="button">ALL</button>
+                    <button class="filter-btn" data-filter="horizontal" type="button">16:9</button>
+                    <button class="filter-btn" data-filter="vertical" type="button">9:16</button>
+                    <button class="filter-btn" data-filter="image" type="button">STILLS</button>
+                </div>
+            </div>
+
+            <div class="archive-grid">
+                <!-- แนวนอน -->
+                <article class="media-card span-2" data-type="horizontal" data-src="videos/latin-america.mp4" data-poster="images/latin-america.jpg" data-title="Latin America" data-meta="16:9 • VIDEO GRAPHIC">
+                    <div class="media-frame ratio-16-9">
+                        <img src="images/latin-america.jpg" alt="Latin America" loading="lazy">
+                        <span class="media-badge">▶ 16:9</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">VIDEO</span>
+                        <h4>Latin America</h4>
+                    </div>
+                </article>
+
+                <article class="media-card span-2" data-type="horizontal" data-src="videos/breaking-news2.mp4" data-poster="images/breaking-news2.jpg" data-title="Breaking News 2" data-meta="16:9 • BROADCAST">
+                    <div class="media-frame ratio-16-9">
+                        <img src="images/breaking-news2.jpg" alt="Breaking News 2" loading="lazy">
+                        <span class="media-badge">▶ 16:9</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">NEWS</span>
+                        <h4>Breaking News 2</h4>
+                    </div>
+                </article>
+
+                <article class="media-card span-2" data-type="horizontal" data-src="videos/kitkat.mp4" data-poster="images/kitkat.jpg" data-title="KitKat Campaign" data-meta="16:9 • COMMERCIAL">
+                    <div class="media-frame ratio-16-9">
+                        <img src="images/kitkat.jpg" alt="KitKat Campaign" loading="lazy">
+                        <span class="media-badge">▶ 16:9</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">AD</span>
+                        <h4>KitKat</h4>
+                    </div>
+                </article>
+
+                <article class="media-card span-2" data-type="horizontal" data-src="videos/documentary-guard.mp4" data-poster="images/documentary-guard.jpg" data-title="สารคดีน้องการ์ด" data-meta="16:9 • DOC">
+                    <div class="media-frame ratio-16-9">
+                        <img src="images/documentary-guard.jpg" alt="สารคดีน้องการ์ด" loading="lazy">
+                        <span class="media-badge">▶ 16:9</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">DOC</span>
+                        <h4>สารคดีน้องการ์ด</h4>
+                    </div>
+                </article>
+
+                <!-- แนวตั้ง -->
+                <article class="media-card" data-type="vertical" data-src="videos/bu-open-house-2026.mp4" data-poster="images/bu-open-house-2026.jpg" data-title="BU Open House 2026" data-meta="9:16 • VERTICAL">
+                    <div class="media-frame ratio-9-16">
+                        <img src="images/bu-open-house-2026.jpg" alt="BU Open House 2026" loading="lazy">
+                        <span class="media-badge">▶ 9:16</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">REELS</span>
+                        <h4>BU Open House 2026</h4>
+                    </div>
+                </article>
+
+                <article class="media-card" data-type="vertical" data-src="videos/close-friend.mp4" data-poster="images/close-friend.jpg" data-title="เพื่อนสนิท" data-meta="9:16 • VERTICAL">
+                    <div class="media-frame ratio-9-16">
+                        <img src="images/close-friend.jpg" alt="เพื่อนสนิท" loading="lazy">
+                        <span class="media-badge">▶ 9:16</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">SHORT</span>
+                        <h4>เพื่อนสนิท</h4>
+                    </div>
+                </article>
+
+                <!-- รูป / เกม -->
+                <article class="media-card" data-type="image" data-src="images/game-01.png" data-title="Dream Echo - Game 01" data-meta="1:1 • KEY ART">
+                    <div class="media-frame ratio-1-1">
+                        <img src="images/game-01.png" alt="Dream Echo Game 01" loading="lazy">
+                        <span class="media-badge">IMG</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">GAME</span>
+                        <h4>เกม-01</h4>
+                    </div>
+                </article>
+
+                <article class="media-card" data-type="image" data-src="images/img-1480-2.jpg" data-title="Dream Echo Scene" data-meta="4:3 • STILL">
+                    <div class="media-frame ratio-4-3">
+                        <img src="images/img-1480-2.jpg" alt="Dream Echo Scene" loading="lazy">
+                        <span class="media-badge">IMG</span>
+                    </div>
+                    <div class="media-body">
+                        <span class="media-tag">STILL</span>
+                        <h4>Dream Echo</h4>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- LIGHTBOX MODAL -->
+        <div class="lightbox" id="mediaLightbox" aria-hidden="true">
+            <div class="lightbox-dialog">
+                <div class="lightbox-head">
+                    <div>
+                        <small id="lightboxMeta"></small>
+                        <h4 id="lightboxTitle"></h4>
+                    </div>
+                    <button type="button" class="lightbox-close" id="lightboxClose">✕</button>
+                </div>
+                <div class="lightbox-stage" id="lightboxStage"></div>
+            </div>
+        </div>
     </section>
 
 
