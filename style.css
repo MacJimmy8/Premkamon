@@ -1,5 +1,4 @@
-
- {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -398,6 +397,194 @@ footer,
     color: #e5d5f5;
 }
 
+/* UNIVERSITY ARCHIVE */
+.archive-block {
+    max-width: 1050px;
+    margin: 55px auto 0;
+    background: #fff;
+    border: 4px solid #292333;
+    box-shadow: 9px 9px 0 #292333;
+    padding: 26px;
+}
+
+.archive-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+    border-bottom: 3px dashed #d8c7ee;
+}
+
+.archive-topbar h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.filter-btn {
+    padding: 9px 12px;
+    background: #fff7fc;
+    border: 2px solid #292333;
+    box-shadow: 3px 3px 0 #292333;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 8px;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background: #ffd9eb;
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 #292333;
+}
+
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.media-card {
+    background: #fffafd;
+    border: 3px solid #292333;
+    box-shadow: 5px 5px 0 #292333;
+    cursor: pointer;
+    transition: transform .2s ease;
+}
+
+.media-card:hover {
+    transform: translateY(-4px);
+}
+
+.media-card.span-2 {
+    grid-column: span 2;
+}
+
+.media-card.is-hidden {
+    display: none;
+}
+
+.media-frame {
+    position: relative;
+    background: #1b1724;
+    overflow: hidden;
+    border-bottom: 3px solid #292333;
+}
+
+.ratio-16-9 { aspect-ratio: 16 / 9; }
+.ratio-9-16  { aspect-ratio: 9 / 16; }
+.ratio-4-3   { aspect-ratio: 4 / 3; }
+.ratio-1-1   { aspect-ratio: 1 / 1; }
+
+.media-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.media-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 7px;
+    background: #fff;
+    border: 2px solid #292333;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 7px;
+}
+
+.media-body {
+    padding: 12px 14px;
+}
+
+.media-tag {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 7px;
+    color: #a27ab8;
+}
+
+.media-body h4 {
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+/* LIGHTBOX */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(41, 35, 51, 0.78);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 999;
+}
+
+.lightbox.open {
+    display: flex;
+}
+
+.lightbox-dialog {
+    width: min(920px, 100%);
+    max-height: 90vh;
+    background: #fff;
+    border: 4px solid #292333;
+    box-shadow: 9px 9px 0 #292333;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.lightbox-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    background: #e7dcff;
+    border-bottom: 3px solid #292333;
+}
+
+.lightbox-head small {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 8px;
+    color: #7e5c9d;
+}
+
+.lightbox-close {
+    width: 34px;
+    height: 34px;
+    border: 2px solid #292333;
+    background: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.lightbox-stage {
+    padding: 18px;
+    background: #181420;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.lightbox-stage video,
+.lightbox-stage img {
+    max-width: 100%;
+    max-height: 70vh;
+    border-radius: 4px;
+}
+
 /* CONTACT */
 .contact-section {
     position: relative;
@@ -511,6 +698,10 @@ footer {
         width: 100%;
         margin: auto;
     }
+
+    .archive-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 550px) {
@@ -537,6 +728,14 @@ footer {
 
     .project-number {
         font-size: 20px;
+    }
+
+    .archive-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .media-card.span-2 {
+        grid-column: span 1;
     }
 
     .contact-card {
