@@ -1,54 +1,45 @@
 
-/* Smooth scroll for navigation */
+document.addEventListener("DOMContentLoaded", function () {
 
-document.querySelectorAll('a[href^="#"]').forEach(link => {
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener("click", function (event) {
+            const target = document.querySelector(this.getAttribute("href"));
 
-    link.addEventListener('click', function(e) {
-
-        const target = document.querySelector(
-            this.getAttribute('href')
-        );
-
-        if (target) {
-            e.preventDefault();
-
-            target.scrollIntoView({
-                behavior: 'smooth'
-            });
-        }
-
+            if (target) {
+                event.preventDefault();
+                target.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
+        });
     });
 
-});
 
+    // Scroll Reveal Animation
+    const revealElements = document.querySelectorAll(".reveal");
 
-/* Reveal sections when scrolling */
+    const observer = new IntersectionObserver(function (entries) {
 
-const observer = new IntersectionObserver((entries) => {
+        entries.forEach(function (entry) {
 
-    entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
 
-        if (entry.isIntersecting) {
+                // Stop observing after the animation has played
+                observer.unobserve(entry.target);
+            }
 
-            entry.target.classList.add('visible');
+        });
 
-            observer.unobserve(entry.target);
-
-        }
-
+    }, {
+        threshold: 0.15
     });
 
-}, {
-    threshold: 0.12
-});
 
-
-document.querySelectorAll(
-    '.section, .timeline-card, .showcase-card'
-).forEach(element => {
-
-    element.classList.add('reveal');
-
-    observer.observe(element);
+    revealElements.forEach(function (element) {
+        observer.observe(element);
+    });
 
 });
