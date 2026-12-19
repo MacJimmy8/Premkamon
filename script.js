@@ -1,16 +1,54 @@
-// Smoothly reveal content as it enters the screen.
-const items = document.querySelectorAll('.section, .timeline-card, .work-card, .about-card');
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
+
+/* Smooth scroll for navigation */
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener('click', function(e) {
+
+        const target = document.querySelector(
+            this.getAttribute('href')
+        );
+
+        if (target) {
+            e.preventDefault();
+
+            target.scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
     });
-  }, { threshold: 0.12 });
-  items.forEach((item) => {
-    item.classList.add('reveal');
-    observer.observe(item);
-  });
-}
+
+});
+
+
+/* Reveal sections when scrolling */
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add('visible');
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+
+document.querySelectorAll(
+    '.section, .timeline-card, .showcase-card'
+).forEach(element => {
+
+    element.classList.add('reveal');
+
+    observer.observe(element);
+
+});
